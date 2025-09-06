@@ -1,0 +1,5 @@
+# public/.htaccess
+Options -Indexes
+<FilesMatch "\.(env|ini|log|sqlite)$">
+  Require all denied
+</FilesMatch>
